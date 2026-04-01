@@ -1,0 +1,11 @@
+{
+    "database": {
+        "config": ["todolist", "root", "Delphian@1"],
+        "options": {
+            "host": "localhost",
+            "dialect": "mysql",
+            "logging": false,
+            "port": 3306
+        }
+    }
+}
